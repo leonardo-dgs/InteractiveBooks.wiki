@@ -1,5 +1,5 @@
 ## Create a new book
-First of all, you have to create a new file with extension .yml in the books folder, the name of file will be the book id.
+First of all, you have to create a new file with extension .yml in the books folder, the name of file without ".yml" will be the book id.
 
 ## Book Structure
 `````````````````````
