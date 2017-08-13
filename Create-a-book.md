@@ -32,4 +32,4 @@ The section "Pages" contains the pages of the book, '1', '2'... are the pages.
 ## Tags
 Tags are used for create effects on the text, such as show a tooltip or open a link.
 This is the structure:
-<hover/click type="text/item/entity" value="hover value">Text with effect<reset>
+`<hover/click type="text/item/entity" value="hover value">Text with effect<reset>`
