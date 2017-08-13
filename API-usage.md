@@ -1,4 +1,4 @@
-InteractiveBooks has a simple and versatile API that can be used importing the jar file of the plugin into your project as library.
+InteractiveBooks has a simple and versatile API that can be used importing the jar file of the plugin into your project as library and add dependency in your `plugin.yml`.
 
 ## Get a book
 You can get a book calling the function `InteractiveBooks.getBook(String id, Player player, FileConfiguration bookConfig)`
