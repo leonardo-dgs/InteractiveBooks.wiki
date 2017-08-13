@@ -35,3 +35,4 @@ This is the structure:
 
 `<hover/click type="text/item/entity/link/run_command" value="hover value">Text with effect<reset>`
 
+More information about Tags: https://github.com/Leomixer17/InteractiveBooks/wiki/Tags
