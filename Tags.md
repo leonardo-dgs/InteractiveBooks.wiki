@@ -5,6 +5,8 @@ Here are the tags that serve to give effects to a text
 
 The structure is `<hover type="hover type" value="hover value">Hoverable text<reset>`
 
+Where "hover type" is the type of hover, and "hover value" is the value of the hover such as the text of tooltip.
+
 Types:
 * `text`
 
@@ -12,6 +14,8 @@ Types:
 `<click>` is for a click event.
 
 The structure is `<click type="click type" value="click value">Clickable text<reset>`
+
+Where "click type" is the type of click, and "click value" is the value of the click such as the link to open or the command to run.
 
 Types:
 * `link` or `url`
