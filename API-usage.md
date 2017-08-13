@@ -1,1 +1,11 @@
-InteractiveBooks has a simple and versatile API
+InteractiveBooks has a simple and versatile API that can be used importing the jar file of the plugin into your project as library.
+
+## Get a book
+You can get a book calling the function `InteractiveBooks.getBook(String id, Player player, FileConfiguration bookConfig)`
+
+Where `id` is the id to apply to the book that must be unique, `player` is the player used to get placeholders, can be omitted if you don't use placeholders, and bookConfig is the configuration file of the book, you can also replace it with the text of the configuration.
+
+## Get a book by id
+You can get a book, already saved in memory, from its id, calling the function `InteractiveBooks.getBookById(Player player, String id)`
+
+Where `player` is the player used to get placeholders, can be omitted if you don't use placeholders, and `id` is the book's id
