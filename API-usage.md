@@ -9,3 +9,6 @@ Where `id` is the id to apply to the book that must be unique, `player` is the p
 You can get a book, already saved in memory, from its id, calling the function `InteractiveBooks.getBookById(Player player, String id)`
 
 Where `player` is the player used to get placeholders, can be omitted if you don't use placeholders, and `id` is the book's id
+
+## Inject books in InteractiveBooks
+You can get the HashMap in wich InteractiveBooks saves the configs used to get the book items. It's possible to add or remove a configuration saved in memory, for a later use. The function is: `InteractiveBooks.getConfigs()`. It returns an HashMap, with book ids as keys, and FileConfiguration (book contents) as values.
