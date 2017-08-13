@@ -27,10 +27,11 @@ Pages:
   - 'Balance: &6%vault_eco_balance%'
   - 'Online players: &4%server_online%'
 `````````````````````
-The section "Pages" contains the pages of the book, '1', '2'... are the pages.
+The section "Pages" contains the pages of book, '1', '2'... are the pages, and each "- 'example text'" is a line.
 
 ## Tags
 Tags are used for create effects on the text, such as show a tooltip or open a link.
 This is the structure:
 
-`<hover/click type="text/item/entity" value="hover value">Text with effect<reset>`
+`<hover/click type="text/item/entity/link/run_command" value="hover value">Text with effect<reset>`
+
