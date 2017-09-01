@@ -20,6 +20,7 @@ Where "click type" is the type of click, and "click value" is the value of the c
 Types:
 * `link` or `url`
 * `run_command`
+* `change_page`
 
 ## Break line
 To break a line, place `<br>` where do you want in book's pages.
