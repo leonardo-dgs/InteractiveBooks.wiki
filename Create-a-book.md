@@ -33,6 +33,6 @@ The section "Pages" contains the pages of book, '1', '2'... are the pages, and e
 Tags are used for create effects on the text, such as show a tooltip or open a link.
 This is the structure:
 
-`<hover/click type="text/item/entity/link/run_command" value="hover value">Text with effect<reset>`
+`<hover|click type="text|item|entity|link|run_command" value="value">Text with effect<reset>`
 
 More information about Tags: https://github.com/Leomixer17/InteractiveBooks/wiki/Tags
