@@ -3,13 +3,13 @@ First of all, you have to create a new file with extension .yml in the books fol
 
 ## Book Structure
 `````````````````````
-#Item's name
+# Item's name
 Name: ExampleName
-#Book's title
+# Book's title
 Title: ExampleTitle
-#Book's author
+# Book's author
 Author: Leomixer17
-#Item's lore
+# Item's lore
 Lore:
 - Example lore 1
 - Example lore 2
