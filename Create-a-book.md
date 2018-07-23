@@ -17,7 +17,7 @@ Pages:
   '1':
   - '<hover type="text" value="I''m the text of tooltip">Hover here to see a tooltip<reset>'
   - '<click type="run_command" value="/examplecommand">Click here to run a command<reset>'
-  - '<click type="link" value="https://www.rublitio.it">Click here to open a link<reset>'
+  - '<click type="link" value="https://www.spigotmc.org/resources/interactivebooks.45604/">Click here to open a link<reset>'
   '2':
   - '&cExample placeholders'
   - ''
