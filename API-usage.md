@@ -1,14 +1,18 @@
 InteractiveBooks has a simple and versatile API that can be used importing the jar file of the plugin into your project as library and add dependency in your `plugin.yml`.
 
 ## Get a book
-You can get a book calling the function `InteractiveBooks.getBook(String id, Player player, FileConfiguration bookConfig)`
-
-Where `id` is the id to apply to the book that must be unique, `player` is the player used to get placeholders, can be omitted if you don't use placeholders, and bookConfig is the configuration file of the book, you can also replace it with the text of the configuration.
+You can get a book already loaded calling the function `InteractiveBooks.getBook(String id)`\
+Where `id` is the book id, `player` is the player used to get placeholders, can be omitted if you don't use placeholders.
 
 ## Get a book by id
-You can get a book, already saved in memory, from its id, calling the function `InteractiveBooks.getBookById(String id, Player player)`
+You can get a book, already saved in memory, from its id, calling the function `InteractiveBooks.getBook(String id)`.\
+Where `id` is the book's id.
 
-Where `id` is the book's id and `player` is the player used to get placeholders, can be omitted if you don't use placeholders.
+## Get loaded books
+You can get an HashMap with all loaded books by calling the function `InteractiveBooks.getBooks()`
 
-## Inject books in InteractiveBooks
-You can get the HashMap in wich InteractiveBooks saves the configs used to get the book items. It's possible to add or remove a configuration saved in memory, for a later use. The function is: `InteractiveBooks.getBookConfigs()`. It returns an HashMap, with book ids as keys, and FileConfiguration (book contents) as values.
+## Register books in InteractiveBooks
+You can register a book, so it will be as if it had been loaded from a file in the InteractiveBooks' books folder.\
+The function is: `InteractiveBooks.registerBook(IBook book)`\
+You can unregister it, with: `InteractiveBooks.unregisterBook(String id)`\
+Where `id` is the book id
