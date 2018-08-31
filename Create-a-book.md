@@ -5,22 +5,32 @@ First of all, you have to create a new file with extension .yml in the books fol
 `````````````````````
 # Item's name
 name: ExampleName
+
 # Book's title
 title: ExampleTitle
+
 # Book's author
 author: Leomixer17
+
 # Book's generation
 # Valid values: ORIGINAL, COPY_OF_ORIGINAL, COPY_OF_COPY, TATTERED
 generation: ORIGINAL
+
 # Item's lore
 lore:
 - Example lore 1
 - Example lore 2
+
+# Command to open this book
+# You can remove this by setting it to ''
+# Separate multiple commands with a space
+open_command: 'examplebook'
+
 pages:
   '1':
-  - '<tooltip:I''m the text of tooltip>Hover here to see a tooltip<reset>'
-  - '<run command:/examplecommand>Click here to run a command<reset>'
-  - '<link:https://www.spigotmc.org/resources/interactivebooks.45604/>Click here to open a link'
+  - '<tooltip:I''m a tooltip>Hover here to see a tooltip<reset>'
+  - '<tooltip:Run the command "/examplecommand"><run command:/examplecommand>Click here to run a command<reset>'
+  - '<link:https://www.spigotmc.org/resources/interactivebooks.45604/>Click here to open a link<reset>'
   '2':
   - '&cExample placeholders'
   - ''
