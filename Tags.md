@@ -1,16 +1,16 @@
-Here are the tags to give effects to a text.
-They are in this form:
+Here are the tags to give effects to a text.\
+They are in this form:\
 `<effect type:value>affected text<reset>`
 
 ## Hover Effects
-Hover effects are triggered when the mouse pointer hovers the specified text.
-There is currently only one hover effect, the text tooltip:
-`<tooltip:tooltip text>visible text with tooltip<reset>`
-or:
+Hover effects are triggered when the mouse pointer hovers the specified text.\
+There is currently only one hover effect, the text tooltip:\
+`<tooltip:tooltip text>visible text with tooltip<reset>`\
+or:\
 `<show text:tooltip text>visible text with tooltip<reset>`
 
 ## Click Effects
-Click effects are triggered when the specified text is clicked.
+Click effects are triggered when the specified text is clicked.\
 The available click effects are:
 * Open a link: `<link:url>visible link text<reset>`
 * Run a command: `<run command:/command>clickable text<reset>`
