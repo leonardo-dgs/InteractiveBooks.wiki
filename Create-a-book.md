@@ -2,34 +2,32 @@
 First of all, you have to create a new file with extension .yml in the books folder, the name of file without ".yml" will be the book id.
 
 ## Book Structure
-`
-# Item's name
-name: ExampleName
-# Book's title
-title: ExampleTitle
-# Book's author
-author: Leomixer17
-# Book's generation
-# Valid values: ORIGINAL, COPY_OF_ORIGINAL, COPY_OF_COPY, TATTERED
-generation: ORIGINAL
-# Item's lore
-lore:
-- Example lore 1
-- Example lore 2
-pages:
-  '1':
-  - '<tooltip:I''m the text of tooltip>Hover here to see a tooltip<reset>'
-  - '<run command:/examplecommand>Click here to run a command<reset>'
-  - '<link:https://www.spigotmc.org/resources/interactivebooks.45604/>Click here to open a link'
-  '2':
-  - '&cExample placeholders'
-  - ''
-  - 'Name: &a%player_name%'
-  - 'Level: &6%player_level%'
-  - 'Gamemode: &c%player_gamemode%'
-  - 'Balance: &6%vault_eco_balance%'
-  - 'Online players: &4%server_online%'
-`
+`# Item's name`
+`name: ExampleName`
+`# Book's title`
+`title: ExampleTitle`
+`# Book's author`
+`author: Leomixer17`
+`# Book's generation`
+`# Valid values: ORIGINAL, COPY_OF_ORIGINAL, COPY_OF_COPY, TATTERED`
+`generation: ORIGINAL`
+`# Item's lore`
+`lore:`
+`- Example lore 1`
+`- Example lore 2`
+`pages:`
+  `'1':`
+  `- '<tooltip:I''m the text of tooltip>Hover here to see a tooltip<reset>'`
+  `- '<run command:/examplecommand>Click here to run a command<reset>'`
+  `- '<link:https://www.spigotmc.org/resources/interactivebooks.45604/>Click here to open a link'`
+  `'2':`
+  `- '&cExample placeholders'`
+  `- ''`
+  `- 'Name: &a%player_name%'`
+  `- 'Level: &6%player_level%'`
+  `- 'Gamemode: &c%player_gamemode%'`
+  `- 'Balance: &6%vault_eco_balance%'`
+  `- 'Online players: &4%server_online%'`
 The section "pages" contains the pages of book, '1', '2'... are the pages, and each "- 'example text'" is a line.
 
 ## Tags
