@@ -10,7 +10,7 @@ name: ExampleName
 title: ExampleTitle
 
 # Book's author
-author: Leomixer17
+author: ExampleAuthor
 
 # Book's generation
 # Valid values: ORIGINAL, COPY_OF_ORIGINAL, COPY_OF_COPY, TATTERED
