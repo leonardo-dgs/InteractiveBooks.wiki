@@ -15,6 +15,7 @@ The available click effects are:
 * Open a link: `<link:url>visible link text<reset>`
 * Run a command: `<run command:/command>clickable text<reset>`
 * Suggest a command: `<suggest command:command>clickable text<reset>`
+* Change book page: `<change page:page number>clickable text<reset>`
 
 
 ## Break line
