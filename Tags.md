@@ -1,5 +1,5 @@
 Here are the tags to give effects to a text.\
-They are in this form:\
+They are in this form:
 
 `<effect type:value>affected text<reset>`
 
