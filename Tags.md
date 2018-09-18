@@ -5,7 +5,7 @@ They are in this form:
 
 ## Hover Effects
 Hover effects are triggered when the mouse pointer hovers the specified text.\
-There is currently only one hover effect, the text tooltip:\
+There is currently only one hover effect, the text tooltip:
 
 `<tooltip:tooltip text>visible text with tooltip<reset>`
 
