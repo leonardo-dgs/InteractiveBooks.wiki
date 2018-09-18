@@ -20,7 +20,7 @@ The available click effects are:
 
 ## Special characters
 There are some special or ambiguous characters that need a code to be inserted.\
-To break a line, put `<br>` where do you want in book's pages.
+To break a line, put `<br>` where do you want in book's pages.\
 To insert angular brackets (that are ambiguous due the syntax), use html codes (`&lt;` for `<`, `&gt;` for `>`)
 
 ## Reset
