@@ -18,8 +18,10 @@ The available click effects are:
 * Change book page: `<change page:page number>clickable text<reset>`
 
 
-## Break line
-To break a line, place `\n` where do you want in book's pages.
+## Special characters
+There are some special or ambiguous characters that need a code to be inserted.
+To break a line, put `<br>` where do you want in book's pages.
+To insert angular brackets (that are ambiguous due the syntax), use html codes (`&lt;` for `<`, `&gt;` for `>`)
 
 ## Reset
 `<reset>` is used to clear any effect (hover and click events), but doesn't affect color codes and text formatting.
