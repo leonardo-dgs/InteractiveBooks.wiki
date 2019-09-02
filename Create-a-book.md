@@ -1,8 +1,7 @@
-## Create a new book
-First of all, you have to create a new file with extension .yml in the books folder, the name of file without ".yml" will be the book id.
+# This is an example book to show how to create one
+# Note: The placeholders in this book (like %player_name%) need PlaceholderAPI installed
+# with the proper expansion, see here for more informations: https://www.spigotmc.org/resources/placeholderapi.6245/
 
-## Book Structure
-`````````````````````
 # Item's name
 name: ExampleName
 
@@ -39,13 +38,3 @@ pages:
   - 'Gamemode: &c%player_gamemode%'
   - 'Balance: &6%vault_eco_balance%'
   - 'Online players: &4%server_online%'
-`````````````````````
-The section "pages" contains the pages of book, '1', '2'... are the pages, and each "- 'example text'" is a line.
-
-## Tags
-Tags are used for create effects on the text, such as show a tooltip or open a link.
-This is the structure:
-
-`<show text|link|run command|change page:value>Text with effect<reset>`
-
-More information about Tags: https://github.com/Leomixer17/InteractiveBooks/wiki/Tags
