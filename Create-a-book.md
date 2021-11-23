@@ -1,11 +1,11 @@
 ## Create a new book
-First of all, you have to create a new file with extension .yml in the books folder, the name of file without ".yml" will be the book id.
+First of all, you have to create a new file with extension .yml in the books folder, the name of the file removing the extension will be the book id.
 
 ## Book Structure
 `````````````````````
 # This is an example book to show how to create one
 # Note: The placeholders in this book (like %player_name%) need PlaceholderAPI installed
-# with the proper expansion, see here for more informations: https://www.spigotmc.org/resources/placeholderapi.6245/
+# with the proper expansions, see here for more information: https://www.spigotmc.org/resources/placeholderapi.6245/
 
 # Item's name
 name: ExampleName
@@ -30,26 +30,30 @@ lore:
 # Separate multiple commands with a space
 open_command: 'examplebook'
 
+# For the placeholders to work correctly
+# you have to download the Vault plugin:
+# https://www.spigotmc.org/resources/vault.34315/
+# and the Player and Vault expansions for PlaceholderAPI:
+# /papi ecloud download Player
+# /papi ecloud download Vault
+# /papi reload
 pages:
   '1':
-  - '<tooltip:I''m a tooltip>Hover here to see a tooltip<reset>'
-  - '<tooltip:Run the command "/examplecommand"><run command:/examplecommand>Click here to run a command<reset>'
-  - '<link:https://www.spigotmc.org/resources/interactivebooks.45604/>Click here to open a link<reset>'
+  - '<hover:show_text:"I''m a tooltip">Hover here to see a tooltip</hover:show_text>'
+  - '<hover:show_text:"Run the command "/examplecommand""><click:run_command:/examplecommand>Click here to run a command<reset>'
+  - '<click:open_url:https://www.spigotmc.org/resources/45604/>Click here to open a link</click>'
   '2':
-  - '&cExample placeholders'
+  - '<red>Example placeholders</red>'
   - ''
-  - 'Name: &a%player_name%'
-  - 'Level: &6%player_level%'
-  - 'Gamemode: &c%player_gamemode%'
-  - 'Balance: &6%vault_eco_balance%'
-  - 'Online players: &4%server_online%'
+  - 'Name: <green>%player_name%</green>'
+  - 'Level: <gold>%player_level%</gold>'
+  - 'Gamemode: <red>%player_gamemode%</red>'
+  - 'Balance: <gold>%vault_eco_balance%</gold>'
+  - 'Online players: <dark_red>%server_online%</dark_red>'
+
 `````````````````````
-The section "pages" contains the pages of book, '1', '2'... are the pages, and each "- 'example text'" is a line.
+The section "pages" contains the pages of book, '1', '2'... are the pages, and each `- 'line content here'` is a line.
 
 ## Tags
-Tags are used for create effects on the text, such as show a tooltip or open a link.
-This is the structure:
-
-`<show text|link|run command|change page:value>Text with effect<reset>`
-
-More information about Tags: https://github.com/Leomixer17/InteractiveBooks/wiki/Tags
+Tags are used for create effects on the text, such as show text when hovering with the mouse or open a link.
+InteractiveBooks uses MiniMessage to parse these tags, so you can check what is possible in the [MiniMessage documentation](https://docs.adventure.kyori.net/minimessage#format).
