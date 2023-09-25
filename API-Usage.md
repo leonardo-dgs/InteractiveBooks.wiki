@@ -1,4 +1,25 @@
-InteractiveBooks has a simple and versatile API that can be used importing the jar file of the plugin into your project as library and add dependency in your `plugin.yml`.
+## Maven
+```
+<repository>
+    <id>codemc-repo</id>
+    <url>https://repo.codemc.io/repository/maven-public/</url>
+</repository>
+```
+```
+<dependency>
+    <groupId>net.leonardo_dgs</groupId>
+    <artifactId>InteractiveBooks</artifactId>
+    <version>1.7.2</version>
+</dependency>
+```
+
+## Gradle
+```
+maven { url = 'https://repo.codemc.org/repository/maven-public/' }
+```
+```
+implementation 'net.leonardo_dgs:InteractiveBooks:1.7.2'
+```
 
 ## Get a book
 You can get a book already loaded calling the function `InteractiveBooks.getBook(String id)`\
