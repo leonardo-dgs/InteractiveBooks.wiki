@@ -6,7 +6,7 @@ They have this pattern:
 ## Hover Effects
 Hover effects are triggered when the mouse pointer hovers the specified text.\
 The available hover effects are:
-* Show text: `<hover:show_text:"text">visible text with tooltip<hover:show_text>`
+* Show text: `<hover:show_text:"text">visible text with tooltip</hover:show_text>`
 
 ## Click Effects
 Click effects are triggered when the specified text is clicked.\
